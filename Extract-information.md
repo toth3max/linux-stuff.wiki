@@ -10,7 +10,7 @@ will print something like this
 
 `ip addr show`
 
-One way to get you public IP address is to curl icanhazip.com
+One way to get your public IP address is to curl icanhazip.com
 
 `curl -4 icanhazip.com`
 
