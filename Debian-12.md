@@ -1,6 +1,6 @@
 Debian 12 specific stuff I have collected. 
 
-### Make your user join the sudo group
+## Make your user join the sudo group
 
 `su`
 
