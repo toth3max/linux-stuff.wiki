@@ -34,4 +34,19 @@ You can combine it with `lsof -i :8888 -t` (-t will make it only return the PID 
 
 `sudo kill -9 $(lsof -i :8888 -t)`
 
+### Check temperature (Raspbery Pi)
 
+*GPU*
+
+`vcgencmd measure_temp`
+
+*CPU*
+
+`cat /sys/class/thermal/thermal_zone0/temp`
+
+or
+
+```
+cpu=$(</sys/class/thermal/thermal_zone0/temp)
+echo "$((cpu/1000)) c"
+```
